@@ -1,0 +1,18 @@
+{
+  "name": "sortly-agent-harness",
+  "version": "1.0.0",
+  "description": "Local AI file organizer demonstrating OpenWorker agent harness engineering: secret redaction, path confinement, and human-in-the-loop approvals.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "seed-demo": "node scripts/seed-demo.mjs"
+  },
+  "dependencies": {
+    "@openworkerai/harness-sdk": "0.1.0-beta.4"
+  }
+}

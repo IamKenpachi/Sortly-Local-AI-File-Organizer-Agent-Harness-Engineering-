@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f5f0">
+    <title>Sortly — Local file organizer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Sortly home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>sortly<span class="brand-period">.</span></span>
+      </a>
+      <div class="local-badge"><span class="local-dot"></span><span>LOCAL WORKSPACE</span></div>
+    </header>
+
+    <main class="layout">
+      <section class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> YOUR FILES, IN THEIR PLACE</div>
+        <h1>A little less<br>digital <span>clutter.</span></h1>
+        <p class="lede">Let your local organizing agent sort the loose files and folders. You choose where it works; it handles the busywork.</p>
+        <div class="steps" aria-label="How it works">
+          <div class="step"><span class="step-number">01</span><span>Flatten</span></div>
+          <span class="step-arrow" aria-hidden="true">→</span>
+          <div class="step"><span class="step-number">02</span><span>Understand</span></div>
+          <span class="step-arrow" aria-hidden="true">→</span>
+          <div class="step"><span class="step-number">03</span><span>Organize</span></div>
+        </div>
+        <div class="sparkle sparkle-one" aria-hidden="true">✳</div>
+        <div class="sparkle sparkle-two" aria-hidden="true">✳</div>
+      </section>
+
+      <section class="organizer-card" aria-labelledby="card-title">
+        <div class="card-heading">
+          <div>
+            <div class="card-kicker">FILE ORGANIZER <span>✳</span></div>
+            <h2 id="card-title">Ready when you are.</h2>
+          </div>
+          <div class="folder-illustration" aria-hidden="true">
+            <div class="folder-back"></div><div class="folder-paper paper-one"></div><div class="folder-paper paper-two"></div><div class="folder-front"></div>
+            <span class="folder-spark">✦</span>
+          </div>
+        </div>
+
+        <form id="organize-form">
+          <label for="directory">FOLDER TO ORGANIZE</label>
+          <div class="path-field">
+            <span class="path-icon" aria-hidden="true">⌘</span>
+            <input id="directory" name="directory" type="text" value="demo-workspace/" autocomplete="off" spellcheck="false" required>
+          </div>
+          <p class="field-hint">Use a path on this machine. Your grouping choice is saved for next time.</p>
+          <fieldset class="grouping-picker">
+            <legend>GROUP FILES BY <span id="grouping-memory-status">Default: balanced mix</span></legend>
+            <label class="group-choice">
+              <input type="radio" name="grouping" value="by_type">
+              <span class="group-choice-card"><strong>By file type</strong><small>Documents, images, spreadsheets, and other formats.</small></span>
+            </label>
+            <label class="group-choice">
+              <input type="radio" name="grouping" value="by_topic">
+              <span class="group-choice-card"><strong>By project or topic</strong><small>Keep related files together across formats.</small></span>
+            </label>
+            <label class="group-choice">
+              <input type="radio" name="grouping" value="balanced" checked>
+              <span class="group-choice-card"><strong>Balanced mix</strong><small>Group by topic, with type folders when useful.</small></span>
+            </label>
+          </fieldset>
+          <button id="organize-button" type="submit">
+            <span class="button-label">Organize folder</span><span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+        </form>
+
+        <div class="card-footer">
+          <span class="status-indicator" id="connection-dot"></span>
+          <span id="connection-status" role="status">Connecting to your agent…</span>
+          <span class="footer-lock" aria-hidden="true">▣</span>
+          <span>Files stay on this machine</span>
+        </div>
+      </section>
+
+      <section class="activity-card" aria-labelledby="activity-title" aria-live="polite">
+        <div class="activity-header">
+          <div>
+            <div class="activity-kicker"><span class="pulse-dot" id="activity-dot"></span> LIVE ACTIVITY</div>
+            <h2 id="activity-title">What’s happening</h2>
+          </div>
+          <span class="activity-count" id="activity-count">0 calls</span>
+        </div>
+        <div id="run-status" class="run-status" data-state="idle">Choose a folder and start organizing.</div>
+        <ol id="activity-list" class="activity-list">
+          <li class="activity-empty" id="activity-empty">
+            <span class="empty-symbol" aria-hidden="true">⌁</span>
+            <span>Tool calls will appear here as your agent works.</span>
+          </li>
+        </ol>
+        <div class="activity-bottom"><span class="activity-rule"></span><span>OPENWORKER HARNESS</span><span class="activity-rule"></span></div>
+      </section>
+
+      <footer class="page-footer"><span>MADE FOR A CLEARER DESKTOP</span><span>LOCAL FIRST <i>✳</i></span></footer>
+    </main>
+
+  </body>
+</html>
