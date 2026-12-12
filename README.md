@@ -1,6 +1,16 @@
 # Sortly — Local AI File Organizer (Agent Harness Engineering)
 
-A lightweight, local-first AI file organizer built with Node.js and the `@openworkerai/harness-sdk` to demonstrate practical **agent harness engineering**: wrapping an LLM tool loop with strict filesystem confinement, API-key redaction, human-in-the-loop (HITL) approval gates, and deterministic recovery.
+[![CI](https://github.com/IamKenpachi/Sortly-Local-AI-File-Organizer-Agent-Harness-Engineering-/actions/workflows/ci.yml/badge.svg)](https://github.com/IamKenpachi/Sortly-Local-AI-File-Organizer-Agent-Harness-Engineering-/actions/workflows/ci.yml)
+![Node.js >=20](https://img.shields.io/badge/Node.js-%3E%3D20-339933?logo=nodedotjs&logoColor=white)
+![OpenWorker SDK](https://img.shields.io/badge/OpenWorker-Harness%20SDK-111827)
+![Agent Harness Engineering](https://img.shields.io/badge/Skill-Agent%20Harness%20Engineering-2563EB)
+![Human in the Loop](https://img.shields.io/badge/Guardrail-Human--in--the--Loop-0F766E)
+![Secret Redaction](https://img.shields.io/badge/Security-Secret%20Redaction%20%26%20Confinement-B45309)
+![License: MIT](https://img.shields.io/badge/License-MIT-6B7280)
+
+A lightweight, local-first AI file organizer built with Node.js and `@openworkerai/harness-sdk` to demonstrate practical **agent harness engineering**: wrapping an LLM tool loop with strict filesystem confinement, API-key redaction, human-in-the-loop (HITL) approval gates, and deterministic recovery.
+
+**Skills Showcased:** `Agent Harness Design` · `LLM Tool Calling & Guardrails` · `Human-in-the-Loop Approvals` · `Secret Scanning & Redaction` · `Filesystem Confinement` · `Server-Sent Events (SSE)` · `Automated Testing (node:test)` · `GitHub Actions CI`
 
 ---
 
